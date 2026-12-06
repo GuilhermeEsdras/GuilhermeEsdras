@@ -36,8 +36,21 @@ users, and these days I also run **[Esdras Tech](https://esdras.tech)**, my own 
     <td width="50%" valign="top">
       <a href="https://lab.esdras.tech/ledgerly"><img src="https://raw.githubusercontent.com/GuilhermeEsdras/ledgerly/main/apps/web/public/og.png" alt="Ledgerly digital wallet" /></a>
       <br /><b>💸 Ledgerly</b> · A digital wallet where every cent adds up, even when two withdrawals race.
-      <br /><sub>Nuxt 4 · FastAPI · PostgreSQL</sub>
+      <br /><sub>Nuxt 4 · Python · FastAPI · PostgreSQL</sub>
       <br /><a href="https://lab.esdras.tech/ledgerly">Live demo</a> · <a href="https://github.com/GuilhermeEsdras/ledgerly">Code</a>
+    </td>
+  </tr>
+</table>
+
+### 🧑‍💻 Portfolio
+
+<table>
+  <tr>
+    <td>
+      <a href="https://developer.esdras.tech/en"><img src="https://developer.esdras.tech/en/opengraph-image" width="360" alt="Guilherme Esdras’s developer portfolio" /></a>
+      <br />Case studies and my résumé in English, Portuguese, and Spanish.
+      <br /><sub>Next.js · TypeScript · i18n</sub>
+      <br /><a href="https://developer.esdras.tech/en">Explore the portfolio</a>
     </td>
   </tr>
 </table>
@@ -72,7 +85,5 @@ users, and these days I also run **[Esdras Tech](https://esdras.tech)**, my own 
 | 2021–23 | **Synchro** · LADS/IFPB | Full Stack · Java/Spring Batch, React, SAP HANA for a tax system |
 | 2021–22 | **Accenture** | Oracle BRM · C modules for telecom billing |
 | 2018–23 | **IFPB** | B.Sc. in Computer Engineering |
-
-See my [portfolio and résumé](https://developer.esdras.tech) for case studies and more about my work.
 
 <p align="center"><sub>Thanks for stopping by ✨ If something here sparks an idea, <a href="mailto:guilherme.esdras.dev@gmail.com">drop me a line</a>.</sub></p>
