@@ -1,12 +1,9 @@
-<a href="https://developer.esdras.tech">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
-    <img src="assets/header-light.svg" width="100%" alt="Guilherme Esdras · Senior Software Engineer, full stack" />
-  </picture>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
+  <img src="assets/header-light.svg" width="100%" alt="Guilherme Esdras · Senior Software Engineer, full stack" />
+</picture>
 
 <p align="center">
-  <a href="https://developer.esdras.tech"><img src="https://img.shields.io/badge/Portfolio-developer.esdras.tech-fbbf24?style=for-the-badge&labelColor=09090b" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/guilhermeesdras/"><img src="https://img.shields.io/badge/LinkedIn-guilhermeesdras-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=09090b" alt="LinkedIn" /></a>
   <a href="mailto:guilherme.esdras.dev@gmail.com"><img src="https://img.shields.io/badge/Email-say%20hi-ef4444?style=for-the-badge&logo=gmail&logoColor=white&labelColor=09090b" alt="Email" /></a>
 </p>
@@ -23,6 +20,25 @@ users, and these days I also run **[Esdras Tech](https://esdras.tech)**, my own 
     <td align="center" width="25%">🚀<br /><b>CI 20 → 3 min</b><br /><sub>Turborepo + GitLab CI</sub></td>
     <td align="center" width="25%">🧭<br /><b>~12 engineers</b><br /><sub>front-end team I led</sub></td>
     <td align="center" width="25%">🌎<br /><b>English C2</b><br /><sub>EF SET · remote teams</sub></td>
+  </tr>
+</table>
+
+### 🔭 Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://lab.esdras.tech/waitless"><img src="https://raw.githubusercontent.com/GuilhermeEsdras/waitless/main/docs/brand/assets/og.en.png" alt="Waitless virtual queue" /></a>
+      <br /><b>🎟️ Waitless</b> · An open-source virtual queue with QR tickets, live updates on your phone, and a TV display for staff calls.
+      <br /><sub>Next.js · Java · Spring Boot · Kotlin · Kafka</sub>
+      <br /><a href="https://lab.esdras.tech/waitless/join/DEMO42">Try the demo queue</a> · <a href="https://github.com/GuilhermeEsdras/waitless">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://lab.esdras.tech/ledgerly"><img src="https://raw.githubusercontent.com/GuilhermeEsdras/ledgerly/main/apps/web/public/og.png" alt="Ledgerly digital wallet" /></a>
+      <br /><b>💸 Ledgerly</b> · A digital wallet where every cent adds up, even when two withdrawals race.
+      <br /><sub>Nuxt 4 · FastAPI · PostgreSQL</sub>
+      <br /><a href="https://lab.esdras.tech/ledgerly">Live demo</a> · <a href="https://github.com/GuilhermeEsdras/ledgerly">Code</a>
+    </td>
   </tr>
 </table>
 
@@ -47,25 +63,6 @@ users, and these days I also run **[Esdras Tech](https://esdras.tech)**, my own 
   </tr>
 </table>
 
-### 🔭 Take a look
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://lab.esdras.tech/ledgerly/"><img src="https://raw.githubusercontent.com/GuilhermeEsdras/ledgerly/main/apps/web/public/og.png" alt="Ledgerly" /></a>
-      <br /><b>💸 Ledgerly</b>: a digital wallet where every cent adds up, even when two withdrawals race.
-      <br /><sub>Nuxt 4 · FastAPI · PostgreSQL</sub>
-      <br /><a href="https://lab.esdras.tech/ledgerly/">Live demo</a> · <a href="https://github.com/GuilhermeEsdras/ledgerly">Code</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://developer.esdras.tech/en"><img src="https://developer.esdras.tech/en/opengraph-image" alt="developer.esdras.tech" /></a>
-      <br /><b>🧑‍💻 Portfolio</b>: the full story, case studies and my résumé in PT, EN and ES.
-      <br /><sub>Next.js · TypeScript · i18n</sub>
-      <br /><a href="https://developer.esdras.tech">developer.esdras.tech</a>
-    </td>
-  </tr>
-</table>
-
 ### 🛤️ Where I've been
 
 | When | Where | What I did |
@@ -75,5 +72,7 @@ users, and these days I also run **[Esdras Tech](https://esdras.tech)**, my own 
 | 2021–23 | **Synchro** · LADS/IFPB | Full Stack · Java/Spring Batch, React, SAP HANA for a tax system |
 | 2021–22 | **Accenture** | Oracle BRM · C modules for telecom billing |
 | 2018–23 | **IFPB** | B.Sc. in Computer Engineering |
+
+See my [portfolio and résumé](https://developer.esdras.tech) for case studies and more about my work.
 
 <p align="center"><sub>Thanks for stopping by ✨ If something here sparks an idea, <a href="mailto:guilherme.esdras.dev@gmail.com">drop me a line</a>.</sub></p>
