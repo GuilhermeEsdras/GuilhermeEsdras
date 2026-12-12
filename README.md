@@ -28,13 +28,25 @@ users, and these days I also run **[Esdras Tech](https://esdras.tech)**, my own 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://lab.esdras.tech/waitless"><img src="https://raw.githubusercontent.com/GuilhermeEsdras/waitless/main/docs/brand/assets/og.en.png" alt="Waitless virtual queue" /></a>
+      <a href="https://lab.esdras.tech/waitless">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://lab.esdras.tech/waitless/api/cover?theme=dark&amp;lang=en" />
+          <source media="(prefers-color-scheme: light)" srcset="https://lab.esdras.tech/waitless/api/cover?theme=light&amp;lang=en" />
+          <img src="https://lab.esdras.tech/waitless/api/cover?theme=dark&amp;lang=en" width="100%" alt="Waitless virtual queue" />
+        </picture>
+      </a>
       <br /><b>🎟️ Waitless</b> · An open-source virtual queue with QR tickets, live updates on your phone, and a TV display for staff calls.
       <br /><sub>Next.js · Java · Spring Boot · Kotlin · Kafka</sub>
       <br /><a href="https://lab.esdras.tech/waitless/join/DEMO42">Try the demo queue</a> · <a href="https://github.com/GuilhermeEsdras/waitless">Code</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://lab.esdras.tech/ledgerly"><img src="https://raw.githubusercontent.com/GuilhermeEsdras/ledgerly/main/apps/web/public/og.png" alt="Ledgerly digital wallet" /></a>
+      <a href="https://lab.esdras.tech/ledgerly">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://lab.esdras.tech/ledgerly/api/svg/cover?theme=dark&amp;lang=en" />
+          <source media="(prefers-color-scheme: light)" srcset="https://lab.esdras.tech/ledgerly/api/svg/cover?theme=light&amp;lang=en" />
+          <img src="https://lab.esdras.tech/ledgerly/api/svg/cover?theme=dark&amp;lang=en" width="100%" alt="Ledgerly digital wallet" />
+        </picture>
+      </a>
       <br /><b>💸 Ledgerly</b> · A digital wallet where every cent adds up, even when two withdrawals race.
       <br /><sub>Nuxt 4 · Python · FastAPI · PostgreSQL</sub>
       <br /><a href="https://lab.esdras.tech/ledgerly">Live demo</a> · <a href="https://github.com/GuilhermeEsdras/ledgerly">Code</a>
